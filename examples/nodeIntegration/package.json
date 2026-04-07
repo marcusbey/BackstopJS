@@ -14,7 +14,7 @@
   "license": "ISC",
   "devDependencies": {
     "backstopjs": "^2.3.7",
-    "koa": "^1.2.4",
+    "koa": "^3.2.0",
     "koa-serve": "^0.1.7",
     "lodash": "^4.17.4",
     "yargs": "^6.6.0"
